@@ -1,0 +1,74 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyOM3PfDz+1qEzGNZgmwU7B1",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/odetundeopeyemi-ctrl/data-science-cohort/blob/main/2nd%20Class%20\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 23,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "ej-RmWEHMwMj",
+        "outputId": "b8804deb-c850-4396-c3cc-4ab7dee71f38"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "What is your first name? Ope\n",
+            "What is your last name? Yemi\n",
+            "Enter test score? 8\n",
+            "Enter exam score? 8\n",
+            "YEMI,\n",
+            "  Your total is, 16.00 : Fail\n",
+            "Is the total score even : True\n"
+          ]
+        }
+      ],
+      "source": [
+        "first_name = input(\"What is your first name? \")\n",
+        "last_name = input(\"What is your last name? \")\n",
+        "full_greeting = (f\"Hello, {first_name} {last_name.upper()}\").split()[-1]\n",
+        "\n",
+        "def add_total(test, exam):\n",
+        "  return test + exam\n",
+        "test = int(input(\"Enter test score? \"))\n",
+        "exam = int(input(\"Enter exam score? \"))\n",
+        "if add_total(test, exam) < 70:\n",
+        "  print(f\"\"\"{full_greeting},\n",
+        "  Your total is, {add_total(test, exam):.2f} : Fail\"\"\")\n",
+        "else:\n",
+        "  print(f\"Your total is, {add_total(test, exam)} : Pass\")\n",
+        "\n",
+        "is_even = add_total(test,exam)%2 == 0\n",
+        "print(f\"Is the total score even : {is_even}\")"
+      ]
+    }
+  ]
+}
