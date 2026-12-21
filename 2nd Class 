@@ -4,7 +4,7 @@
   "metadata": {
     "colab": {
       "provenance": [],
-      "authorship_tag": "ABX9TyOM3PfDz+1qEzGNZgmwU7B1",
+      "authorship_tag": "ABX9TyNGNTqru+VRIF+y2rMm0Xj+",
       "include_colab_link": true
     },
     "kernelspec": {
@@ -28,27 +28,37 @@
     },
     {
       "cell_type": "code",
-      "execution_count": 23,
+      "execution_count": null,
       "metadata": {
         "colab": {
           "base_uri": "https://localhost:8080/"
         },
         "id": "ej-RmWEHMwMj",
-        "outputId": "b8804deb-c850-4396-c3cc-4ab7dee71f38"
+        "outputId": "422fc861-a830-444d-85e6-373988d2b4a0"
       },
       "outputs": [
         {
           "output_type": "stream",
           "name": "stdout",
           "text": [
-            "What is your first name? Ope\n",
-            "What is your last name? Yemi\n",
-            "Enter test score? 8\n",
+            "What is your first name? ope\n",
+            "What is your last name? you\n",
+            "Enter test score? 7\n",
             "Enter exam score? 8\n",
-            "YEMI,\n",
-            "  Your total is, 16.00 : Fail\n",
-            "Is the total score even : True\n"
+            "YOU,\n",
+            "  Your total is, 15.00 : Fail\n",
+            "Is the total score even : False\n"
           ]
+        },
+        {
+          "output_type": "execute_result",
+          "data": {
+            "text/plain": [
+              "15"
+            ]
+          },
+          "metadata": {},
+          "execution_count": 4
         }
       ],
       "source": [
@@ -67,7 +77,287 @@
         "  print(f\"Your total is, {add_total(test, exam)} : Pass\")\n",
         "\n",
         "is_even = add_total(test,exam)%2 == 0\n",
-        "print(f\"Is the total score even : {is_even}\")"
+        "print(f\"Is the total score even : {is_even}\")\n",
+        "\n",
+        "add_total(test,exam)\n",
+        "#"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def main():\n",
+        "  value = int(input(\"Enter a value: \"))\n",
+        "  print(f\"The value {grade_score(value)}\")\n",
+        "\n",
+        "def grade_score (value):\n",
+        "  if value >= 50:\n",
+        "    return \"pass\"\n",
+        "  else:\n",
+        "    return \"fail\"\n",
+        "\n",
+        "main()"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "1lsjfGdmd4vQ",
+        "outputId": "6e2f4f87-3e41-4f1d-c610-cb3dddb05d22"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a value: 53\n",
+            "The value pass\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "sound = \"bark\"\n",
+        "number = int(input(\"Enter a number: \"))\n",
+        "while number > 0:\n",
+        "  number -= 1\n",
+        "  print(sound)\n",
+        "  print(number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "l08MpYHRgptC",
+        "outputId": "9b7ad070-d702-4456-f181-41d62cc49484"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Enter a number: 6\n",
+            "bark\n",
+            "5\n",
+            "bark\n",
+            "4\n",
+            "bark\n",
+            "3\n",
+            "bark\n",
+            "2\n",
+            "bark\n",
+            "1\n",
+            "bark\n",
+            "0\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "numbers = [1, 2, 3, 4]\n",
+        "for number in numbers:\n",
+        "  print(number)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "DFdQwvB2h4aP",
+        "outputId": "c45d84ae-6b56-4bf0-ccad-70edcfb52618"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "2\n",
+            "3\n",
+            "4\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "names = [\"ope\", \"pet\", \"ode\"]\n",
+        "print(names[0:2])"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zNLsmaqcjOOp",
+        "outputId": "3297b973-0ae9-4bd7-ffcd-2d52fd06dbb3"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "['ope', 'pet']\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "n = int(input(\"enter n: \"))\n",
+        "if n%2 != 0:\n",
+        "    print(\"Weird\")\n",
+        "elif n%2 == 0 and 2 <= n <= 5:\n",
+        "    print(\"Not Weird\")\n",
+        "elif 6 <= n <= 20:\n",
+        "    print(\"Weird\")\n",
+        "else :\n",
+        "    print(\"Not Weird\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "qmOVUgFcm6Nq",
+        "outputId": "09aa0fa3-1557-49ab-b87c-c604132d95d5"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter n: 44\n",
+            "Not Weird\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "a = int(input((\"enter a: \")))\n",
+        "b = int(input((\"enter b: \")))\n",
+        "print(a+b)\n",
+        "print(a-b)\n",
+        "print(a*b)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "CfaiCtM1WjFz",
+        "outputId": "c6bb41f2-2e99-4ee2-b4cf-6b46d102783b"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter a: 2\n",
+            "enter b: 3\n",
+            "5\n",
+            "-1\n",
+            "6\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "n = int(input(\"enter n: \"))\n",
+        "for i in range(n):\n",
+        " print(i ** 2)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "NgkC9O8BXLTI",
+        "outputId": "153a9aa4-7c40-4eea-eaca-b07c77c24bcd"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter n: 4\n",
+            "0\n",
+            "1\n",
+            "4\n",
+            "9\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "rdef is_leap(year):\n",
+        "  return year%4 == 0 or (year%100 != 0 and year%400 == 0)\n",
+        "year = int(input(\"enter year: \"))\n",
+        "print(is_leap(year))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "npXrSD8uZcb1",
+        "outputId": "0b71b179-a408-446d-ebc6-96892063a030"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter year: 2000\n",
+            "True\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "def is_leap(year):\n",
+        "  if year%4 == 0:\n",
+        "    return True\n",
+        "  elif year%100 == 0:\n",
+        "    return False\n",
+        "  elif year%400 == 0:\n",
+        "    return True\n",
+        "year = int(input(\"enter year: \"))\n",
+        "print(is_leap(year))"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "NxLG8YnDb2aD",
+        "outputId": "b1eae474-14e9-40f9-8596-b946051bc4ac"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "enter year: 2000\n",
+            "True\n"
+          ]
+        }
       ]
     }
   ]
